@@ -1,0 +1,51 @@
+/* -------------------- FOOTER -------------------- */
+footer {
+    background-color: var(--gray-dark);
+    color: var(--white);
+    padding: 30px 80px;
+}
+
+
+.containerFooter {
+    display: flex;
+    justify-content: space-between;
+}
+
+.containerfooters {
+    padding: 0 10px;
+}
+
+.containerfooters h4 {
+    margin-bottom: 10px;
+    font-size: 16px;
+    border-bottom: 2px solid var(--green-primary);
+    padding-bottom: 5px;
+}
+
+.containerfooters ul {
+    list-style: none;
+    padding: 0;
+}
+
+.containerfooters ul li a {
+    color: #ccc;
+    text-decoration: none;
+    font-size: 14px;
+}
+
+.social-media {
+    display: flex;
+    gap: 15px;
+    font-size: 24px;
+    margin-top: 10px;
+}
+
+.social-media a {
+    color: var(--white);
+    /* Desactivamos el tamaño por defecto del font-size en los 'a' */
+    font-size: initial; 
+}
+
+.social-media a img {
+    width: 24px;
+}
